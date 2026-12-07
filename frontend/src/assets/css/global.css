@@ -1,0 +1,110 @@
+@font-face {
+  font-family: "NunitoSans";
+  src: url(../fonts/NunitoSans-VariableFont_YTLC\,opsz\,wdth\,wght.ttf);
+}
+@font-face {
+  font-family: "Orbitron";
+  src: url(../fonts/Orbitron-VariableFont_wght.ttf);
+}
+@font-face {
+  font-family: "Poppins-Bold";
+  src: url(../fonts/Poppins-Bold.ttf);
+}
+@font-face {
+  font-family: "Poppins-Medium";
+  src: url(../fonts/Poppins-Medium.ttf);
+}
+@font-face {
+  font-family: "Poppins-Regular";
+  src: url(../fonts/Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: "Poppins-SemiBold";
+  src: url(../fonts/Poppins-SemiBold.ttf);
+}
+
+*{
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  --p-tabs-active-bar-background: none !important;
+}
+
+body {
+  background-color: #f9f9f9;
+  font-family: "Poppins-Regular";
+}
+
+.main-container {
+  margin-top: 7rem;
+  margin-left: 16rem;
+  margin-right: 1.5rem;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1024px) {
+  .main-container {
+    margin-left: 0;
+    width: 100%;
+    padding: 0px 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-container {
+    margin-left: 0;
+    margin-right: 0.5rem;
+    width: 100%;
+    padding: 0px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-container {
+    margin-left: 0 !important;
+    width: 100%;
+    padding: 0px 15px;
+  }
+}
+
+.p-inputtext {
+  box-shadow: none !important;
+  border: 1px solid #e0e0df !important;
+}
+
+.p-select {
+  box-shadow: none !important;
+  border: 1px solid #e0e0df !important;
+  height: 42px !important;
+}
+
+.p-error {
+  display: flex;
+  color: red;
+}
+
+.p-inputtext:disabled {
+  opacity: 1 !important;
+  background: #f9f9f9 !important;
+}
+
+.p-select.p-disabled {
+  opacity: 1 !important;
+  background: #f9f9f9 !important;
+}
+
+.p-multiselect.p-disabled {
+  opacity: 1 !important;
+  background: #f9f9f9 !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #e50914e6;
+  border-radius: 6px;
+}
